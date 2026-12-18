@@ -1,0 +1,21 @@
+Tidalino 0.2.12 | Portable Windows x64
+
+Extract the entire ZIP and run bin\tidalino.exe. Press Ctrl+Alt+D or
+click the blue wave tray icon for settings. GIFs need no other installs.
+
+One-time video setup (for video wallpapers and video optimization):
+
+1. Download this exact x64 ZIP directly from the mpv project:
+   https://github.com/mpv-player/mpv/releases/download/git-release/mpv-v0.42.0-dev-gaf46702b0-49878820951-x86_64-w64-mingw32-full.zip
+2. Extract that ZIP. Copy mpv.exe into bin\mpv\mpv.exe in your
+   Tidalino folder. Create the mpv folder inside bin if it is missing.
+   No admin rights or mpv installer are needed.
+3. Use Choose wallpaper or Optimize and use video in Tidalino.
+
+Tidalino verifies the SHA-256 of mpv.exe before running it:
+369e85435e4ec614543ff084284cc533d936b570cf7961003aedd71e5ae0b738
+A different mpv build will not pass this check. No player is downloaded
+by the app. See THIRD-PARTY.md for the upstream source and ZIP checksum.
+
+Exit the old copy first when upgrading. If sign-in startup was enabled,
+choose Update launch at sign-in to this copy from the tray.
